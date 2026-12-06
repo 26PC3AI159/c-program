@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main(){
+inta,b;
+printf("enter a and b");
+scanf("%d%d",&a,&b);
+printf("addition=%d",a+b);
+  printf("subtraction=%d",a-b);
+printf("multiplication=%d",a*b);
+if(b!=0)
+{
+printf("division=%d",a/b);
+prinf(" modulusdivision=%d",a%b);
+}esle{printf("division is not possible");
+} 
+return 0;
+}
+
