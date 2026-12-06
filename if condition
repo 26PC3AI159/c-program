@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main(){
+int a;
+printf("enter a value :");
+scanf("%d",&a);
+if (A%2==0){
+printf("%d is even",a);
+}
+return 0;
