@@ -1,0 +1,25 @@
+#include<stdio.h>
+int main(){
+int a,b,c;
+printf("enter a,b");
+scanf("%d%d',&a,&b);
+c=a;
+c+=b;
+printf("addition or equalto%d\n",c);
+c=a;
+c-=b;
+printf("subtraction or equal to%d\n",c);
+c=a;
+c*=b;
+printf("mutiplication or equalto%d\n",c);
+if(b!=0){
+c=a;
+c=/=b;
+printf("division or equal to=%d\n",c);
+c=a;
+c%=b;
+printf("modulus division or equal to%d\n",c);
+} else { 
+printf("divsion is not possible");}
+return 0;
+}
