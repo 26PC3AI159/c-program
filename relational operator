@@ -1,0 +1,13 @@
+#include<stdio.h>
+intmain()
+{  int a,b;
+  printf("enter a and b");
+  scanf("%d%d",&a,&b);
+  printf("greater than =%d\n",a>b);
+  printf("lessthan=%d\n",a<b);
+  printf("greaterthan or equalto=%d\n",a>=b);
+  printf("lessthan or equal to=%d\n",a<=b);
+ printf("notequalto=%d\n",a!=b);
+
+ return 0;
+ }
