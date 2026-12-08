@@ -1,0 +1,13 @@
+#inclue<stdio.h>
+int main(){
+int time ;
+printf("enter the time");
+scanf("%d",&time);
+if(time <= 750 ){
+printf("i reached the bus ");
+}
+else{
+printf(" i miss the bus ");
+}
+return 0;
+}
