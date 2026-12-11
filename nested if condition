@@ -1,0 +1,21 @@
+#include<stdio.h>
+int  main(){
+int age,salary;
+printf("enter ege");
+scanf("%d",&age );
+printf("enter your monthiy salary");
+scanf("%d",&salary);
+if(age>=23&&age<=66){
+if (salary >=100000){
+printf("congratulations for your marriage\n");
+}
+else{
+     printf("look for another option \n");
+  }
+}
+else{
+     printf("stay single");
+}
+
+return 0;
+}
